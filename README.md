@@ -8,7 +8,7 @@ AI视频脚本优化服务，支持分镜生成、Shot级输出、Seedance Promp
 ### 1. 克隆仓库
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/William0702/Script-optimization.git
 cd script-optimizer-api
 ```
 
@@ -19,14 +19,30 @@ cp .env.example .env
 # 编辑 .env 文件，填入你的API Keys和LLM配置
 ```
 
-### 3. Docker部署
+### 3. Docker部署（推荐）
 
 ```bash
 cd docker
 docker-compose up -d
 ```
 
-### 4. 验证服务
+### 4. 裸机部署（无Docker）
+
+```bash
+# 创建虚拟环境
+python3 -m venv venv
+source venv/bin/activate  # Windows: venv\Scripts\activate
+
+# 安装依赖
+pip install -r requirements.txt
+
+# 配置环境变量并启动
+export API_KEYS="your-key"
+export LLM_API_KEY="your-openai-key"
+cd app && uvicorn main:app --host 0.0.0.0 --port 8000
+```
+
+### 5. 验证服务
 
 ```bash
 curl http://localhost:8000/health
