@@ -1,0 +1,153 @@
+{
+  "folklore_horror": {
+    "name": "中式民俗恐怖",
+    "description": "基于中国传统民俗的恐怖元素系统",
+    
+    "symbols": {
+      "paper_money": {
+        "name": "纸钱",
+        "name_en": "Joss Paper",
+        "description": "祭祀用的冥币，燃烧时产生特殊烟雾",
+        "visual": "黄白色纸张，印有铜钱图案，燃烧时卷曲变黑",
+        "usage": ["招魂仪式", "贿赂阴差", "安抚亡魂"]
+      },
+      "yellow_talisman": {
+        "name": "黄符",
+        "name_en": "Yellow Talisman",
+        "description": "道士绘制的符咒，用于驱邪镇鬼",
+        "visual": "黄色宣纸，朱砂符文，边缘可能烧焦",
+        "usage": ["封印僵尸", "驱邪避凶", "镇宅安家"]
+      },
+      "bronze_bell": {
+        "name": "铜铃",
+        "name_en": "Bronze Bell",
+        "description": "招魂或驱邪用的法器，声音特殊",
+        "visual": "古铜色，刻有符文，摇晃时发出清脆声响",
+        "usage": ["招魂引路", "震慑邪祟", "仪式伴奏"]
+      },
+      "soul_banner": {
+        "name": "招魂幡",
+        "name_en": "Soul Banner",
+        "description": "引导亡魂的旗帜，通常在白事中使用",
+        "visual": "白色或黄色长幡，书写亡者姓名，随风飘动",
+        "usage": ["引导亡魂", "标记墓地", "仪式装饰"]
+      },
+      "mirror": {
+        "name": "镜子",
+        "name_en": "Mirror",
+        "description": "连接阴阳两界的媒介，易招邪祟",
+        "visual": "古旧铜镜或现代镜子，可能蒙尘或有裂痕",
+        "usage": ["照见真身", "封印鬼魂", "沟通阴阳"]
+      },
+      "snake_skin": {
+        "name": "蛇皮",
+        "name_en": "Snake Skin",
+        "description": "蜕皮的蛇象征变化与诡异",
+        "visual": "半透明的蛇皮，完整保留鳞片纹理",
+        "usage": ["蜕变化身", "巫术材料", "诡异象征"]
+      },
+      "red_thread": {
+        "name": "红线",
+        "name_en": "Red Thread",
+        "description": "连接姻缘或束缚鬼魂",
+        "visual": "鲜红丝线，可能缠绕或打结",
+        "usage": ["姻缘绑定", "鬼魂束缚", "仪式道具"]
+      },
+      "paper_figure": {
+        "name": "纸人",
+        "name_en": "Paper Figure",
+        "description": "代替真人承受灾厄或作为亡魂容器",
+        "visual": "彩纸糊成的人形，画有五官，可能穿着纸衣",
+        "usage": ["替身挡灾", "亡魂容器", "祭祀用品"]
+      }
+    },
+    
+    "rhythm": {
+      "name": "恐怖节奏五步法",
+      "steps": [
+        {
+          "name": "铺垫",
+          "name_en": "Setup",
+          "description": "建立日常场景，暗示异常",
+          "duration": "30%",
+          "techniques": ["环境细节", "细微异常", "不安氛围"]
+        },
+        {
+          "name": "降临",
+          "name_en": "Arrival",
+          "description": "超自然现象首次出现",
+          "duration": "15%",
+          "techniques": ["突然静默", "温度变化", "视觉异常"]
+        },
+        {
+          "name": "对峙",
+          "name_en": "Confrontation",
+          "description": "人与未知的直接面对",
+          "duration": "25%",
+          "techniques": ["心理压迫", "规则揭示", "力量悬殊"]
+        },
+        {
+          "name": "试探",
+          "name_en": "Probing",
+          "description": "试图理解或对抗",
+          "duration": "20%",
+          "techniques": ["仪式尝试", "规则利用", "希望闪现"]
+        },
+        {
+          "name": "反转",
+          "name_en": "Reversal",
+          "description": "真相揭露或绝望结局",
+          "duration": "10%",
+          "techniques": ["真相揭露", "规则颠覆", "绝望结局"]
+        }
+      ]
+    },
+    
+    "spaces": {
+      "name": "日常空间污染",
+      "description": "将日常空间转化为恐怖场景",
+      "locations": [
+        {
+          "name": "卧室",
+          "horror_elements": ["床底异响", "衣柜缝隙", "镜子倒影", "窗帘飘动"]
+        },
+        {
+          "name": "衣柜",
+          "horror_elements": ["深处黑暗", "衣物飘动", "异味", "莫名声响"]
+        },
+        {
+          "name": "阁楼",
+          "horror_elements": ["积灰旧物", "斜顶压迫", "光线昏暗", "老鼠窸窣"]
+        },
+        {
+          "name": "浴室",
+          "horror_elements": ["镜子雾气", "排水口", "浴帘后", "水滴声"]
+        },
+        {
+          "name": "走廊",
+          "horror_elements": ["尽头黑暗", "灯光闪烁", "回声", "转角盲区"]
+        }
+      ]
+    },
+    
+    "rituals": {
+      "soul_calling": {
+        "name": "招魂仪式",
+        "steps": ["点燃香烛", "摆放供品", "敲击铜铃", "呼喊名字", "等待回应"],
+        "visuals": ["烟雾缭绕", "烛光摇曳", "铃声回荡", "温度骤降"]
+      },
+      "exorcism": {
+        "name": "驱邪仪式",
+        "steps": ["撒糯米", "贴黄符", "念咒语", "焚烧纸钱", "封印邪祟"],
+        "visuals": ["糯米弹跳", "符纸燃烧", "烟雾弥漫", "邪祟挣扎"]
+      }
+    }
+  },
+  
+  "metadata": {
+    "version": "2.7.0",
+    "total_symbols": 8,
+    "total_spaces": 5,
+    "total_rituals": 2
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "styles": {
+    "gothic_cartoon": {
+      "id": "gothic_cartoon",
+      "name": "哥特卡通",
+      "name_en": "Gothic Cartoon",
+      "category": "哥特/古典恐怖类",
+      "tags": ["哥特", "古典恐怖", "维多利亚", "优雅"],
+      "description": "优雅神秘的哥特风格与卡通夸张结合",
+      "ai_prompt": "Gothic cartoon style, dark Victorian aesthetics, elegant spires, ornate architecture, muted color palette with deep purples and blacks, exaggerated proportions, Tim Burton-inspired character designs, dramatic shadows, romantic horror atmosphere",
+      "seedance_prompt": "Gothic atmosphere with cartoon exaggeration, Victorian architecture silhouettes, dramatic rim lighting in deep purple and black, elegant character movements with spindly limbs, romantic horror mood, exaggerated shadows",
+      "visual_features": ["尖拱建筑", "繁复装饰", "深紫黑色调", "修长比例"],
+      "mood": "优雅神秘，浪漫恐怖"
+    },
+    "tim_burton": {
+      "id": "tim_burton",
+      "name": "蒂姆·波顿风格",
+      "name_en": "Tim Burton Style",
+      "category": "哥特/古典恐怖类",
+      "tags": ["波顿", "暗黑童话", "条纹", "扭曲"],
+      "description": "蒂姆·波顿标志性的视觉风格",
+      "ai_prompt": "Tim Burton style, spindly characters with oversized heads, black and white striped patterns, spiraling designs, German Expressionist influence, claymation texture, Danny Elfman aesthetic, whimsical yet macabre",
+      "seedance_prompt": "Tim Burton aesthetic, elongated proportions, spiral and stripe motifs, high contrast black and white with selective color, quirky character movements, German Expressionist angles, whimsical horror atmosphere",
+      "visual_features": ["条纹图案", "螺旋设计", "粘土质感", "德式表现主义角度"],
+      "mood": "怪诞童话，诡异温馨"
+    },
+    "horror_cartoon": {
+      "id": "horror_cartoon",
+      "name": "恐怖卡通",
+      "name_en": "Horror Cartoon",
+      "category": "恐怖/怪诞类",
+      "tags": ["恐怖", "怪诞", "夸张", "血腥"],
+      "description": "夸张怪诞的恐怖卡通风格",
+      "ai_prompt": "Horror cartoon, grotesque exaggeration, rubber-hose animation style, extreme squash and stretch, bold black outlines, limited color palette with blood red accents, 1930s animation aesthetic, creepy yet comedic",
+      "seedance_prompt": "Horror cartoon style with exaggerated features, rubber-hose limb movements, extreme squash and stretch physics, bold graphic outlines, selective red color pops, vintage animation feel, creepy comedy timing",
+      "visual_features": ["橡皮管动画", "极限挤压拉伸", "粗黑轮廓", "血红点缀"],
+      "mood": "恐怖喜剧，怪诞夸张"
+    },
+    "zombie_undead": {
+      "id": "zombie_undead",
+      "name": "僵尸/亡灵",
+      "name_en": "Zombie Undead",
+      "category": "恐怖/怪诞类",
+      "tags": ["僵尸", "亡灵", "腐烂", "末日"],
+      "description": "腐烂质感与亡灵美学的卡通表现",
+      "ai_prompt": "Zombie cartoon style, rotting flesh textures, exposed bones, tattered clothing, greenish decay tones, stumbling movements, dark humor, post-apocalyptic setting, grunge aesthetic",
+      "seedance_prompt": "Undead cartoon aesthetic, decaying textures, jerky zombie movements, green and grey color grading, tattered fabric details, dark comedy timing, apocalyptic atmosphere",
+      "visual_features": ["腐烂质感", "暴露骨骼", "褴褛衣物", "绿灰色调"],
+      "mood": "腐烂幽默，末日荒诞"
+    },
+    "industrial_rust": {
+      "id": "industrial_rust",
+      "name": "工业废墟",
+      "name_en": "Industrial Rust",
+      "category": "科幻/末世类",
+      "tags": ["工业", "废墟", "赛博朋克", "锈蚀"],
+      "description": "80年代工业废墟与赛博朋克微光",
+      "ai_prompt": "Industrial ruins aesthetic, rusted metal textures, exposed pipes and machinery, 1980s factory setting, teal and orange color grading, cyberpunk neon accents, gritty realism, post-industrial decay",
+      "seedance_prompt": "Industrial wasteland, rust textures, steam and smoke effects, teal shadows with orange highlights, neon accent lighting, gritty atmosphere, mechanical movements",
+      "visual_features": ["锈蚀金属", "暴露管道", "青橙色调", "霓虹点缀"],
+      "hex_colors": ["#4A5568", "#D4A574", "#FF0040", "#0040FF"],
+      "mood": "工业怀旧，赛博微光"
+    },
+    "post_apocalyptic": {
+      "id": "post_apocalyptic",
+      "name": "后启示录",
+      "name_en": "Post-Apocalyptic",
+      "category": "科幻/末世类",
+      "tags": ["末世", "废土", "生存", "荒凉"],
+      "description": "末日废土的荒凉美学",
+      "ai_prompt": "Post-apocalyptic wasteland, desert landscapes, makeshift settlements, dust and sand storms, muted earth tones, survival gear, Mad Max inspired, desolate beauty",
+      "seedance_prompt": "Wasteland atmosphere, dust particles, harsh sunlight, earth tone color grading, improvised vehicle movements, desolate landscapes, survivalist aesthetic",
+      "visual_features": ["沙漠景观", "沙尘暴", "土褐色调", "求生装备"],
+      "mood": "荒凉壮美，生存挣扎"
+    },
+    "dark_fairy_tale": {
+      "id": "dark_fairy_tale",
+      "name": "暗黑童话",
+      "name_en": "Dark Fairy Tale",
+      "category": "童话/奇幻类",
+      "tags": ["童话", "暗黑", "扭曲", "寓言"],
+      "description": "扭曲的童话世界",
+      "ai_prompt": "Dark fairy tale, twisted innocence, enchanted forest with sinister undertones, corrupted magic, storybook illustration style, Brothers Grimm atmosphere, cautionary tale visuals",
+      "seedance_prompt": "Fairy tale atmosphere with dark twist, enchanted but threatening forest, magical particle effects with corrupted colors, storybook composition, ominous beauty",
+      "visual_features": ["魔法森林", "腐败魔法", "绘本插画", "格林氛围"],
+      "mood": "诡异童话，美丽危险"
+    },
+    "demon_hell": {
+      "id": "demon_hell",
+      "name": "恶魔/地狱",
+      "name_en": "Demon Hell",
+      "category": "童话/奇幻类",
+      "tags": ["恶魔", "地狱", "火焰", "硫磺"],
+      "description": "地狱景观与恶魔美学",
+      "ai_prompt": "Demonic hellscape, lakes of fire, brimstone and sulfur, grotesque demons, Dante's Inferno inspired, red and black dominant, religious iconography twisted, eternal torment visuals",
+      "seedance_prompt": "Hellish atmosphere, fire and ember effects, red and black color grading, demonic creature movements, infernal lighting, apocalyptic religious imagery",
+      "visual_features": ["火湖", "硫磺烟雾", "红黑主导", "宗教扭曲"],
+      "mood": "地狱恐怖，永恒折磨"
+    },
+    "voodoo_occult": {
+      "id": "voodoo_occult",
+      "name": "巫毒/神秘学",
+      "name_en": "Voodoo Occult",
+      "category": "童话/奇幻类",
+      "tags": ["巫毒", "神秘学", "仪式", "符咒"],
+      "description": "巫毒仪式与神秘学符号",
+      "ai_prompt": "Voodoo occult aesthetic, ritual symbols, veve patterns, candles and smoke, New Orleans atmosphere, spiritual possession, folk magic, mysterious and dangerous",
+      "seedance_prompt": "Occult ritual atmosphere, candle flicker lighting, smoke effects, symbolic patterns, trance-like movements, mystical color grading, spiritual danger",
+      "visual_features": ["仪式符号", "蜡烛烟雾", "新奥尔良氛围", "恍惚状态"],
+      "mood": "神秘危险，灵性恐怖"
+    },
+    "steampunk_dark": {
+      "id": "steampunk_dark",
+      "name": "蒸汽朋克暗黑",
+      "name_en": "Steampunk Dark",
+      "category": "科幻/末世类",
+      "tags": ["蒸汽朋克", "齿轮", "黄铜", "维多利亚科幻"],
+      "description": "暗黑蒸汽朋克机械美学",
+      "ai_prompt": "Dark steampunk, brass gears and copper pipes, Victorian sci-fi, steam and smoke, clockwork mechanisms, sepia and bronze tones, industrial revolution gone wrong",
+      "seedance_prompt": "Steampunk atmosphere, steam effects, brass and copper lighting, mechanical movements, clockwork precision, sepia color grading with bronze highlights",
+      "visual_features": ["黄铜齿轮", "蒸汽烟雾", "发条机械", "棕褐色调"],
+      "mood": "机械浪漫，维多利亚科幻"
+    },
+    "black_comedy": {
+      "id": "black_comedy",
+      "name": "黑色幽默",
+      "name_en": "Black Comedy",
+      "category": "幽默/讽刺类",
+      "tags": ["黑色幽默", "讽刺", "荒诞", "喜剧"],
+      "description": "死亡与荒诞的幽默结合",
+      "ai_prompt": "Black comedy style, death and humor combined, macabre situations played for laughs, ironic juxtapositions, Wes Anderson meets horror, deadpan delivery visuals",
+      "seedance_prompt": "Dark comedy timing, ironic visual juxtapositions, deadpan character reactions, symmetrical compositions, macabre humor atmosphere",
+      "visual_features": ["讽刺并置", "冷面反应", "对称构图", "死亡幽默"],
+      "mood": "荒诞讽刺，死亡喜剧"
+    },
+    "cthulhu_cosmic": {
+      "id": "cthulhu_cosmic",
+      "name": "克苏鲁",
+      "name_en": "Cthulhu Cosmic Horror",
+      "category": "神话/宇宙恐怖类",
+      "tags": ["克苏鲁", "宇宙恐怖", "触手", "疯狂"],
+      "description": "洛夫克拉夫特式宇宙恐怖",
+      "ai_prompt": "Lovecraftian cosmic horror, tentacles and ancient gods, non-Euclidean geometry, madness-inducing vistas, deep sea and space combined, teal and black, incomprehensible entities",
+      "seedance_prompt": "Cosmic horror atmosphere, impossible geometries, tentacle movements, teal abyss color grading, madness visual effects, ancient entity scale",
+      "visual_features": ["触手", "非欧几何", "深海宇宙", "青黑深渊"],
+      "mood": "宇宙恐怖，理智崩坏"
+    },
+    "watercolor_nostalgic": {
+      "id": "watercolor_nostalgic",
+      "name": "水彩怀旧",
+      "name_en": "Watercolor Nostalgic",
+      "category": "生活/日常类",
+      "tags": ["水彩", "怀旧", "温暖", "治愈"],
+      "description": "温暖治愈的水彩怀旧风格",
+      "ai_prompt": "Watercolor nostalgic style, soft edges, warm color palette, childhood memories, Studio Ghibli inspired, gentle lighting, emotional warmth, faded photograph aesthetic",
+      "seedance_prompt": "Watercolor wash effect, soft focus, warm golden hour lighting, gentle movements, nostalgic color grading, emotional warmth atmosphere",
+      "visual_features": ["水彩边缘", "暖色调", "童年记忆", "柔光"],
+      "mood": "温暖治愈，怀旧感伤"
+    }
+  },
+  "metadata": {
+    "version": "2.7.0",
+    "total_styles": 13,
+    "categories": ["哥特/古典恐怖类", "恐怖/怪诞类", "童话/奇幻类", "科幻/末世类", "幽默/讽刺类", "神话/宇宙恐怖类", "生活/日常类"]
+  }
+}
